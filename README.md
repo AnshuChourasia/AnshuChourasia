@@ -1,4 +1,4 @@
-# Hi, I'm Anshu Chourasia 👋
+# Hi, I'm Anshu Chourasia
 
 <p align="center">
   <img src="header.png" width="100%" alt="Anshu Chourasia">
