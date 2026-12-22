@@ -14,117 +14,75 @@
 
 ---
 
-## 👩‍💻 About Me
+## Hi, I'm Anshu Chourasia 👋
 
-- 🎓 B.Tech Information Technology student at **Meghnad Saha Institute of Technology**
-- ☁️ Completed training in **AWS DevOps**
-- 🤖 Exploring **Machine Learning and Artificial Intelligence**
-- 🧠 Hands-on knowledge of **Supervised Machine Learning**
-- 🐍 Working with **Python and Java**
-- 🗄️ Skilled in **SQL**
-- 📊 Experienced with **Data Analysis and Exploratory Data Analysis**
-- 🚀 Building practical projects and publishing them on GitHub
-- 🎯 Interested in Cloud Computing, DevOps, Machine Learning, and Automation
+B.Tech Information Technology student at Meghnad Saha Institute of Technology, focused on DevOps, Machine Learning, and Python. I build practical projects and publish them on GitHub.
 
-I'm passionate about learning new technologies, solving practical problems, and continuously improving my technical skills through hands-on projects.
+- ☁️ Completed the XPro DevOps – AWS DevOps Initiative
+- 🐍 Working with Python and SQL
+- 🤖 Hands-on experience with supervised machine learning
+- 📊 Experienced with data cleaning, exploratory data analysis, and model evaluation
+- 🎯 Looking for internships in DevOps, Machine Learning, and Python
 
 ---
 
 ## ☁️ Cloud & DevOps
 
-- AWS Cloud and DevOps fundamentals
-- Cloud Computing
-- DevOps practices
+- AWS: EC2, S3, CloudWatch, IAM, ECR, AWS CLI
+- CI/CD: AWS CodePipeline, AWS CodeBuild, AWS CodeDeploy, buildspec.yml
+- Containers: Docker
 - Automation and deployment workflows
-
----
 
 ## 🤖 Machine Learning & Data Analytics
 
-I have hands-on experience with supervised machine learning algorithms, including:
+Algorithms: Linear Regression, Logistic Regression, K-Nearest Neighbors (KNN), Decision Trees, Random Forest
 
-- Linear Regression
-- Logistic Regression
-- K-Nearest Neighbors (KNN)
-- Decision Trees
-- Random Forest
-
-Other areas I've worked with:
-
-- Data Cleaning and Preprocessing
-- Exploratory Data Analysis (EDA)
-- Model Evaluation
-- Train-Test Split
-- Cross-Validation
-- Regression and Classification
-
----
-
-## 🚀 Featured Projects
-
-### 🏠 House Price Prediction – Linear Regression
-A machine learning project focused on predicting house prices using regression techniques.
-
-**Technologies:** Python, Pandas, NumPy, Scikit-learn
-
-### 💰 Salary Prediction – Linear Regression
-A supervised machine learning project for predicting salaries based on experience.
-
-**Technologies:** Python, Pandas, Scikit-learn
-
-### 📊 Python Data Analysis
-Exploring datasets through data cleaning, analysis, and visualization.
-
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn
-
-### 🤖 AI Work Agent
-An AI-powered system designed to automate real-world knowledge-work tasks.
-
-**Technologies:** Python, AI, Automation
-
-🚧 Currently under development.
-
----
+Other areas:
+- Data cleaning and preprocessing
+- Exploratory data analysis (EDA)
+- Train-test split and cross-validation
+- Model evaluation with accuracy, precision, recall, F1-score, ROC-AUC, MAE, RMSE, and R²
 
 ## 🛠️ Tech Stack
 
-### 👩‍💻 Programming Languages
+- **Programming:** Python, SQL, HTML, CSS, JavaScript
+- **Data Science & ML:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+- **Cloud & DevOps:** AWS, Docker, CI/CD, Git, GitHub
+- **Database:** SQL, SQLite
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java" />
-</p>
+## 🚀 Featured Projects
 
-### 📊 Data Science & Machine Learning
+**☁️ Flask DevOps API: AWS CI/CD Pipeline**
+Flask REST API deployed through an AWS CI/CD pipeline using CodePipeline and CodeBuild, with buildspec.yml build instructions, IAM roles, and automated testing.
+Technologies: Python, Flask, AWS CodePipeline, AWS CodeBuild, EC2, S3, CloudWatch, Amazon ECR
 
-<p>
-  <img src="https://skillicons.dev/icons?i=sklearn,pandas,numpy" />
-</p>
+**🎗️ Breast Cancer Classification – Logistic Regression**
+Binary classifier for malignant and benign tumors, evaluated with precision, recall, F1-score, confusion matrix, and ROC-AUC.
+Technologies: Python, Pandas, NumPy, Scikit-learn
 
-### ☁️ Cloud & DevOps
+**🌸 Iris Classification – Decision Tree, KNN, and Random Forest**
+Three classifiers compared on the Iris dataset. Random Forest reached 96.67% test accuracy with 5-fold cross-validation.
+Technologies: Python, Scikit-learn
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws" />
-</p>
+**💰 Salary Prediction – Linear Regression**
+Predicts salary using Linear Regression, achieving an R² score of 0.9024 with an 80:20 train-test split.
+Technologies: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
 
-### 🔧 Tools & Technologies
+**🏠 House Price Prediction – Linear Regression**
+Predicts house prices with data preprocessing, feature engineering, and evaluation using MAE, MSE, RMSE, and R².
+Technologies: Python, Pandas, NumPy, Scikit-learn
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+**📊 Python Data Analysis**
+Data cleaning, exploration, and visualization with NumPy, Pandas, Matplotlib, and Seaborn.
+Technologies: Python, Pandas, NumPy, Matplotlib, Seaborn
 
-### 🗄️ Database
+**🗃️ Employee Management System (SQLite and CSV)**
+CRUD operations with SQLite and CSV file handling in Python.
+Technologies: Python, SQLite
 
-- SQL
-
----
-
-## 📚 Currently Focusing On
-
-- AWS Cloud Services
-- DevOps and Automation
-- Strengthening Linux and scripting skills
-- Building practical Cloud and DevOps projects
-- Improving Machine Learning and Python skills
+**🌐 Netflix Front-End Clone**
+Responsive streaming-platform interface built with HTML, CSS, and JavaScript.
+Technologies: HTML, CSS, JavaScript
 
 ---
 
